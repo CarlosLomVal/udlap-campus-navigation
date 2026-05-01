@@ -87,7 +87,7 @@ public class Interfaz extends javax.swing.JFrame{
         //</editor-fold>
         
         //generamos el marco superior de bienvenida
-        JFrame Framepresentacion = new JFrame("Carlos Lomelín, Sebastián Garmendia, Santiago Irigoyen y José A. Vázquez - UDLAP");
+        JFrame Framepresentacion = new JFrame("Carlos Lomelín - UDLAP");
         Framepresentacion.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         Framepresentacion.setSize(800, 600);
         Framepresentacion.setLocationRelativeTo(null);
