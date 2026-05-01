@@ -63,3 +63,7 @@ El sistema fue validado con tres casos de prueba:
    y Cafetería)
 
 En los tres casos, el algoritmo retornó la ruta más corta esperada.
+
+## Consideraciones
+
+Las imágenes de la institución no se incluyen por derechos de autor; reemplazar con imágenes propias en la carpeta src/main/resources/images/
